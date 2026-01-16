@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header class="card__header">
+        <h1>Register</h1>
+        <p>Create your account in just a minute.</p>
+      </header>
+
+      <form id="regForm" novalidate>
+        <div class="grid">
+          <div class="field">
+            <label for="firstName">First Name</label>
+            <input id="firstName" name="firstName" type="text" placeholder="Juan" autocomplete="given-name" />
+            <small class="error" id="err-firstName"></small>
+          </div>
+
+          <div class="field">
+            <label for="lastName">Last Name</label>
+            <input id="lastName" name="lastName" type="text" placeholder="Dela Cruz" autocomplete="family-name" />
+            <small class="error" id="err-lastName"></small>
+          </div>
+
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" placeholder="juan_dc" autocomplete="username" />
+            <small class="error" id="err-username"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="09XXXXXXXXX" autocomplete="tel" />
+            <small class="error" id="err-phone"></small>
+          </div>
+
+          <div class="field full">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="you@email.com" autocomplete="email" />
+            <small class="error" id="err-email"></small>
+          </div>
+
+          <div class="field">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="">Select gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Prefer not to say</option>
+            </select>
+            <small class="error" id="err-gender"></small>
+          </div>
+
+          <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input id="dob" name="dob" type="date" />
+            <small class="error" id="err-dob"></small>
+          </div>
+
+          <div class="field">
+            <label for="country">Country</label>
+            <select id="country" name="country">
+              <option value="">Select country</option>
+              <option>Philippines</option>
+              <option>South Korea</option>
+              <option>Japan</option>
+              <option>United States</option>
+              <option>Other</option>
+            </select>
+            <small class="error" id="err-country"></small>
+          </div>
+
+          <div class="field">
+            <label for="company">Company Name (optional)</label>
+            <input id="company" name="company" type="text" placeholder="Your company's name" />
+            <small class="error" id="err-company"></small>
+          </div>
+
+          <div class="field">
+            <label for="homeAddress">Home Address</label>
+            <textarea id="homeAddress" name="homeAddress" rows="4" placeholder="House No., Street, City"></textarea>
+            <small class="error" id="err-homeAddress"></small>
+          </div>
+
+          <div class="field">
+            <label for="officeAddress">Office Address</label>
+            <textarea id="officeAddress" name="officeAddress" rows="4" placeholder="Office/Building, Street, City"></textarea>
+            <small class="error" id="err-officeAddress"></small>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" />
+              <button type="button" class="toggle" data-toggle="password">Show</button>
+            </div>
+            <small class="hint">Must be 8+ chars with 1 uppercase, 1 lowercase, and 1 number.</small>
+            <small class="error" id="err-password"></small>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Confirm Password</label>
+            <div class="password-wrap">
+              <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-type password" autocomplete="new-password" />
+              <button type="button" class="toggle" data-toggle="confirmPassword">Show</button>
+            </div>
+            <small class="error" id="err-confirmPassword"></small>
+          </div>
+        </div>
+
+        <div class="checks">
+          <label class="check">
+            <input type="checkbox" id="terms" />
+            <span>I agree with the terms & conditions.</span>
+          </label>
+          <small class="error" id="err-terms"></small>
+
+          <label class="check">
+            <input type="checkbox" id="offers" />
+            <span>Receive best offers and updates.</span>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button class="btn" type="submit">Register</button>
+          <button class="btn btn--ghost" type="reset" id="clearBtn">Clear</button>
+        </div>
+
+        <div class="success" id="successBox" role="status" aria-live="polite"></div>
+
+        <footer class="card__footer">
+          <span>Already have an account?</span>
+          <a href="#" onclick="return false;">Login</a>
+        </footer>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
